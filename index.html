@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Ad Audit from the Angle Detective | Minahil Saleem</title>
+<meta name="description" content="Send your numbers and get a written audit showing the one stage where your Meta ads lose sales. Free.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{--black:#0A0A0A;--white:#FFFFFF;--neon:#C8FF2E;--grey:#A3A3A3;--line:#2A2A2A;--max:720px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:18px;line-height:1.55;color:var(--black);background:var(--white)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--neon);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+section{padding:88px 0}
+.dark{background:var(--black);color:var(--white)}
+h1,h2{font-weight:800;line-height:1.05;letter-spacing:-.02em}
+h1{font-size:clamp(2.5rem,8vw,4.4rem)}
+h2{font-size:clamp(1.9rem,5vw,2.7rem);margin-bottom:28px}
+p+p{margin-top:16px}
+.muted{color:var(--grey)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:var(--black);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;max-width:1000px}
+.brand{font-weight:800;color:var(--white);text-decoration:none;font-size:1.15rem}
+.btn{display:inline-block;background:var(--neon);color:var(--black);font-weight:600;text-decoration:none;padding:16px 28px;border-radius:999px;font-size:1.05rem;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.small{padding:9px 18px;font-size:.95rem}
+
+/* hero */
+.hero{padding:96px 0 80px}
+.tag{display:inline-block;background:var(--neon);color:var(--black);font-weight:600;font-size:.9rem;padding:6px 14px;border-radius:999px;margin-bottom:28px}
+.hero h1{margin-bottom:24px}
+.hero .sub{color:#D4D4D4;font-size:1.2rem;max-width:560px;margin-bottom:36px}
+.proof{margin-top:20px;font-size:.95rem;color:var(--grey)}
+
+/* ladder: bars narrow as people drop off */
+.ladder{list-style:none;margin-top:8px}
+.ladder li{margin-bottom:12px}
+.bar{display:flex;align-items:baseline;justify-content:space-between;gap:16px;background:var(--black);color:var(--white);padding:18px 22px;border-radius:14px}
+.bar b{font-size:1.25rem}
+.bar span{color:var(--grey);font-size:1rem;text-align:right}
+.ladder li:nth-child(1) .bar{width:100%}
+.ladder li:nth-child(2) .bar{width:88%}
+.ladder li:nth-child(3) .bar{width:76%}
+.ladder li:nth-child(4) .bar{width:64%}
+.ladder li.leak .bar{background:var(--neon);color:var(--black)}
+.ladder li.leak .bar span{color:var(--black)}
+.after{margin-top:28px;font-weight:600}
+
+/* steps */
+.steps{list-style:none;counter-reset:s;margin-bottom:40px}
+.steps li{counter-increment:s;display:flex;gap:20px;padding:20px 0;border-top:1px solid var(--line)}
+.steps li::before{content:counter(s);font-weight:800;font-size:2rem;line-height:1;color:var(--neon);min-width:28px}
+.steps li:last-child{border-bottom:1px solid var(--line)}
+
+/* proof */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:48px}
+.card{border:2px solid var(--black);border-radius:14px;min-height:150px;display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;font-size:.95rem}
+.about{display:flex;gap:22px;align-items:center}
+.me{flex:0 0 120px;width:120px;height:120px;border-radius:50%;object-fit:cover;object-position:center top;background:var(--neon);border:2px solid var(--black)}
+.photo{flex:0 0 96px;height:96px;border-radius:50%;border:2px solid var(--black);display:flex;align-items:center;justify-content:center;text-align:center;font-size:.75rem;line-height:1.2;padding:8px}
+.ph{background:var(--neon);color:var(--black);padding:1px 6px;border-radius:4px}
+
+/* faq */
+details{border-top:1px solid var(--line);padding:18px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;font-size:1.1rem;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--neon);font-size:1.5rem;line-height:1}
+details[open] summary::after{content:"\2013"}
+details p{color:#D4D4D4;margin-top:12px}
+.final{margin-top:72px}
+.final h2{margin-bottom:24px}
+footer{margin-top:72px;font-size:.9rem;color:var(--grey)}
+
+@media (max-width:640px){
+  section{padding:64px 0}
+  .cards{grid-template-columns:1fr}
+  .card{min-height:90px}
+  .about{flex-direction:column;align-items:flex-start}
+  .bar{flex-direction:column;gap:2px}
+  .bar span{text-align:left}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Minahil</a>
+    <a class="btn small" href="BOOKING_LINK">Book a free audit</a>
+  </div>
+</nav>
+
+<main id="top">
+
+<section class="dark hero">
+  <div class="wrap">
+    <span class="tag">Only 2 audit spots left before 26 Dec</span>
+    <h1>Your ads aren't broken. One stage is. Let's find the culprit.</h1>
+    <p class="sub">I'm your angle detective for D2C wellness and e-commerce brands. Send me your numbers and I'll hand you a written audit that shows exactly where sales are slipping out the back door. Free, obviously.</p>
+    <a class="btn" href="BOOKING_LINK">Book your free Ad Audit &rarr;</a>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>The investigation: 4 stages, 1 culprit</h2>
+    <ol class="ladder">
+      <li><div class="bar"><b>Hook</b><span>Did they stop scrolling?</span></div></li>
+      <li><div class="bar"><b>Body</b><span>Did they stick around?</span></div></li>
+      <li class="leak"><div class="bar"><b>Click</b><span>Did they tap?</span></div></li>
+      <li><div class="bar"><b>Conversion</b><span>Did they buy?</span></div></li>
+    </ol>
+    <p class="after">I find the first stage that is underperforming and fix that one first. Everything after it is noise.</p>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="wrap">
+    <h2>How to get your audit (easy, promise)</h2>
+    <ol class="steps">
+      <li>Book a quick 15-minute intro call. No pitch deck, no pressure.</li>
+      <li>Send me view access to your ad account, or a 30-day export (CTR, conversion rate, CPA, ROAS, frequency).</li>
+      <li>I send back a written audit plus a Loom walkthrough within 3 working days, with your first fix to test.</li>
+    </ol>
+    <a class="btn" href="BOOKING_LINK">Book your free Ad Audit &rarr;</a>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Who's holding the magnifying glass</h2>
+    <div class="about">
+      <img class="me" src="photo.png" alt="Minahil" width="120" height="120" onerror="this.remove()">
+      <p>I'm Minahil, a creative strategist for D2C wellness and e-commerce brands. I've managed Meta ad accounts across different industries at The Digital Crew, and I read your numbers before I write a single ad. Zero guessing, zero vibes-only strategy.</p>
+    </div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="wrap">
+    <details>
+      <summary>Is it actually free?</summary>
+      <p>Yes. The audit is yours to keep. No catch, no surprise invoice.</p>
+    </details>
+    <details>
+      <summary>Do I have to hand over ad account access?</summary>
+      <p>Nope. A 30-day export works too.</p>
+    </details>
+    <details>
+      <summary>What happens after?</summary>
+      <p>You get your findings and a first fix to test. Want help building it? I'll send a simple proposal. If not, we're still friends.</p>
+    </details>
+
+    <div class="final">
+      <h2>Still here? Perfect. Let's find your leak.</h2>
+      <a class="btn" href="BOOKING_LINK">Book your free Ad Audit &rarr;</a>
+    </div>
+
+    <footer>&copy; 2026 Minahil &middot; minahil@minahilsaleem.studio</footer>
+  </div>
+</section>
+
+</main>
+</body>
+</html>
