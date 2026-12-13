@@ -5,170 +5,289 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Free Ad Audit from the Angle Detective | Minahil Saleem</title>
 <meta name="description" content="Send your numbers and get a written audit showing the one stage where your Meta ads lose sales. Free.">
+<script>document.documentElement.className="js"</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
 <style>
-:root{--black:#0A0A0A;--white:#FFFFFF;--neon:#C8FF2E;--grey:#A3A3A3;--line:#2A2A2A;--max:720px}
+:root{--black:#0A0A0A;--white:#FFFFFF;--neon:#C8FF2E;--grey:#A3A3A3;--line:#2A2A2A;--max:1200px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:18px;line-height:1.55;color:var(--black);background:var(--white)}
+body{font-family:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:18px;line-height:1.55;color:var(--black);background:var(--white);overflow-x:hidden}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--neon);outline-offset:3px}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
-section{padding:88px 0}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+section{padding:96px 0;position:relative;overflow:hidden}
 .dark{background:var(--black);color:var(--white)}
-h1,h2{font-weight:800;line-height:1.05;letter-spacing:-.02em}
-h1{font-size:clamp(2.5rem,8vw,4.4rem)}
-h2{font-size:clamp(1.9rem,5vw,2.7rem);margin-bottom:28px}
-p+p{margin-top:16px}
-.muted{color:var(--grey)}
+.neonbg{background:var(--neon);color:var(--black)}
+h1,h2{font-weight:800;line-height:1.04;letter-spacing:-.02em}
+h1{font-size:clamp(2.6rem,6.4vw,4.8rem)}
+h2{font-size:clamp(2rem,4.6vw,3rem);margin-bottom:14px}
+.lede{max-width:600px;margin-bottom:44px;color:#555}
+.dark .lede{color:var(--grey)}
+.hand{font-family:Caveat,"Comic Sans MS",cursive;font-weight:700}
+svg.i{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
 
-/* nav */
 nav{position:sticky;top:0;z-index:10;background:var(--black);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;max-width:1000px}
-.brand{font-weight:800;color:var(--white);text-decoration:none;font-size:1.15rem}
-.btn{display:inline-block;background:var(--neon);color:var(--black);font-weight:600;text-decoration:none;padding:16px 28px;border-radius:999px;font-size:1.05rem;transition:transform .15s}
-.btn:hover{transform:translateY(-2px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{font-weight:800;color:var(--white);text-decoration:none;font-size:1.2rem}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--neon);color:var(--black);font-weight:600;text-decoration:none;padding:16px 28px;border-radius:999px;font-size:1.05rem;border:2px solid var(--neon);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--white)}
+.neonbg .btn,section:not(.dark):not(.neonbg) .btn{border-color:var(--black);background:var(--black);color:var(--neon)}
 .btn.small{padding:9px 18px;font-size:.95rem}
+.btn span{transition:transform .15s}.btn:hover span{transform:translateX(4px)}
 
 /* hero */
-.hero{padding:96px 0 80px}
-.tag{display:inline-block;background:var(--neon);color:var(--black);font-weight:600;font-size:.9rem;padding:6px 14px;border-radius:999px;margin-bottom:28px}
+.hero{padding:80px 0 96px}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}
+.tag{display:inline-block;background:var(--neon);color:var(--black);font-weight:600;font-size:.9rem;padding:6px 14px;border-radius:999px;margin-bottom:26px}
 .hero h1{margin-bottom:24px}
-.hero .sub{color:#D4D4D4;font-size:1.2rem;max-width:560px;margin-bottom:36px}
-.proof{margin-top:20px;font-size:.95rem;color:var(--grey)}
+.sub{color:#D4D4D4;font-size:1.2rem;max-width:560px;margin-bottom:36px}
+.cta{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.cta .hand{color:var(--neon);font-size:1.7rem;transform:rotate(-4deg)}
+.art{position:relative;justify-self:center;width:min(380px,80vw);aspect-ratio:1}
+.blob{width:100%;height:100%;border-radius:50%;background:var(--neon);overflow:hidden;border:3px solid var(--white)}
+.blob img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.chip{position:absolute;display:flex;align-items:center;gap:8px;background:var(--white);color:var(--black);font-weight:600;font-size:.95rem;padding:9px 16px;border-radius:999px;border:2px solid var(--black);white-space:nowrap}
+.chip svg{width:20px;height:20px}
+.c1{top:6%;left:-12%;transform:rotate(-6deg)}
+.c1 svg{animation:wob 2.6s ease-in-out infinite}
+.c2{bottom:8%;right:-8%;transform:rotate(5deg)}
+@keyframes wob{0%,100%{transform:rotate(-12deg)}50%{transform:rotate(14deg)}}
 
-/* ladder: bars narrow as people drop off */
-.ladder{list-style:none;margin-top:8px}
-.ladder li{margin-bottom:12px}
-.bar{display:flex;align-items:baseline;justify-content:space-between;gap:16px;background:var(--black);color:var(--white);padding:18px 22px;border-radius:14px}
-.bar b{font-size:1.25rem}
-.bar span{color:var(--grey);font-size:1rem;text-align:right}
-.ladder li:nth-child(1) .bar{width:100%}
-.ladder li:nth-child(2) .bar{width:88%}
-.ladder li:nth-child(3) .bar{width:76%}
-.ladder li:nth-child(4) .bar{width:64%}
-.ladder li.leak .bar{background:var(--neon);color:var(--black)}
-.ladder li.leak .bar span{color:var(--black)}
-.after{margin-top:28px;font-weight:600}
+.ticker{background:var(--neon);color:var(--black);border-block:2px solid var(--black);overflow:hidden;white-space:nowrap;font-weight:800;font-size:1.15rem}
+.ticker div{display:inline-block;padding:14px 0;animation:slide 30s linear infinite}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* stairs */
+.stairs{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;align-items:start}
+.stair{border:2px solid var(--black);border-radius:18px;padding:24px;background:var(--white)}
+.stair:nth-child(2){margin-top:28px}.stair:nth-child(3){margin-top:56px}.stair:nth-child(4){margin-top:84px}
+.stair h3{font-size:1.4rem;margin:14px 0 4px}
+.stair p{color:#555;font-size:1rem}
+.stair.leak{background:var(--neon)}
+.stair.leak p{color:var(--black)}
+.sus{display:block;font-size:.85rem;font-weight:600;color:#777;margin-bottom:12px}
+.stair.leak .sus{color:var(--black)}
+.stair .hand{display:block;margin-top:10px;font-size:1.4rem;transform:rotate(-3deg)}
+.after{margin-top:56px;font-weight:600;max-width:640px}
+
+/* notes */
+.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:20px}
+.note{background:var(--neon);color:var(--black);border:2px solid var(--black);border-radius:6px;padding:26px 24px;font-size:1.65rem;line-height:1.2;box-shadow:7px 7px 0 #3a3a3a;transition:transform .2s}
+.note:nth-child(1){transform:rotate(-2.5deg)}
+.note:nth-child(2){transform:rotate(1.8deg);background:var(--white)}
+.note:nth-child(3){transform:rotate(-1.2deg)}
+.note:hover{transform:rotate(0) scale(1.03)}
+.tail{margin-top:36px;color:var(--neon);font-size:1.7rem}
 
 /* steps */
-.steps{list-style:none;counter-reset:s;margin-bottom:40px}
-.steps li{counter-increment:s;display:flex;gap:20px;padding:20px 0;border-top:1px solid var(--line)}
-.steps li::before{content:counter(s);font-weight:800;font-size:2rem;line-height:1;color:var(--neon);min-width:28px}
-.steps li:last-child{border-bottom:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-bottom:44px}
+.step{border:2px solid var(--black);border-radius:18px;padding:26px;position:relative}
+.step .n{position:absolute;top:-16px;right:20px;background:var(--neon);border:2px solid var(--black);border-radius:999px;font-weight:800;padding:2px 14px}
+.step svg{margin-bottom:14px}
+.step p{font-size:1.05rem}
 
-/* proof */
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:48px}
-.card{border:2px solid var(--black);border-radius:14px;min-height:150px;display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;font-size:.95rem}
-.about{display:flex;gap:22px;align-items:center}
-.me{flex:0 0 120px;width:120px;height:120px;border-radius:50%;object-fit:cover;object-position:center top;background:var(--neon);border:2px solid var(--black)}
-.photo{flex:0 0 96px;height:96px;border-radius:50%;border:2px solid var(--black);display:flex;align-items:center;justify-content:center;text-align:center;font-size:.75rem;line-height:1.2;padding:8px}
-.ph{background:var(--neon);color:var(--black);padding:1px 6px;border-radius:4px}
+/* about */
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start}
+.about h2{font-size:clamp(2.4rem,6vw,4rem);margin:0}
+.about p+p{margin-top:16px}
+.about .hand{font-size:1.8rem;display:inline-block;transform:rotate(-2deg);margin-top:6px}
 
 /* faq */
-details{border-top:1px solid var(--line);padding:18px 0}
+.faq{max-width:760px}
+details{border-top:1px solid var(--line);padding:20px 0}
 details:last-of-type{border-bottom:1px solid var(--line)}
-summary{cursor:pointer;font-weight:600;font-size:1.1rem;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary{cursor:pointer;font-weight:600;font-size:1.15rem;list-style:none;display:flex;justify-content:space-between;gap:16px}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--neon);font-size:1.5rem;line-height:1}
+summary::after{content:"+";color:var(--neon);font-size:1.6rem;line-height:1}
 details[open] summary::after{content:"\2013"}
 details p{color:#D4D4D4;margin-top:12px}
-.final{margin-top:72px}
-.final h2{margin-bottom:24px}
-footer{margin-top:72px;font-size:.9rem;color:var(--grey)}
+.final{margin-top:88px}
+.final h2{margin-bottom:26px;font-size:clamp(2.2rem,5.4vw,3.6rem)}
+footer{margin-top:80px;padding-top:32px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center;justify-content:space-between;font-size:.9rem;color:var(--grey)}
+.social{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.social a{display:flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;border:2px solid var(--white);color:var(--white);transition:background .15s,color .15s,transform .15s}
+.social a:hover{background:var(--neon);color:var(--black);border-color:var(--neon);transform:translateY(-2px)}
+.social svg{width:22px;height:22px}
+.mail{display:inline-flex;align-items:center;gap:10px;color:var(--white);text-decoration:none;font-weight:600;font-size:1rem}
+.mail:hover{color:var(--neon)}
+.mail svg{width:22px;height:22px;color:var(--neon)}
 
-@media (max-width:640px){
-  section{padding:64px 0}
-  .cards{grid-template-columns:1fr}
-  .card{min-height:90px}
-  .about{flex-direction:column;align-items:flex-start}
-  .bar{flex-direction:column;gap:2px}
-  .bar span{text-align:left}
+.deco{position:absolute;top:50%;width:300px;height:300px;margin-top:-150px;display:none;pointer-events:none;animation:drift 9s ease-in-out infinite}
+.deco.l{right:calc(50% + 620px)}.deco.r{left:calc(50% + 620px);animation-delay:-4s}
+.deco svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:.8;stroke-linecap:round;stroke-linejoin:round}
+.dark .deco{color:var(--neon);opacity:.5}
+.neonbg .deco{color:var(--black);opacity:.28}
+section:not(.dark):not(.neonbg) .deco{color:var(--black);opacity:.14}
+@keyframes drift{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-22px) rotate(4deg)}}
+@media (min-width:1400px){.deco{display:block}}
+.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
+.js .reveal.in{opacity:1;transform:none}
+
+@media (max-width:860px){
+  section{padding:68px 0}
+  .hero .wrap,.about{grid-template-columns:1fr;gap:40px}
+  .art{order:-1;width:min(280px,70vw)}
+  .stairs,.notes,.steps{grid-template-columns:1fr}
+  .stair:nth-child(n){margin-top:0}
+  .c1{left:-4%}.c2{right:-4%}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .ticker div,.c1 svg,.deco{animation:none}
+  .js .reveal{opacity:1;transform:none;transition:none}
+  .btn,.note{transition:none}
+}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="M15 15l6 6"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-tap" viewBox="0 0 24 24"><path d="M5 3l14 7-6 2-2 6z"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 7h12l1 13H5z"/><path d="M9 7a3 3 0 016 0"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></symbol>
+  <symbol id="i-in" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v6M12 17v-4a2.5 2.5 0 015 0v4M12 11v6"/><circle cx="8" cy="7.7" r=".6"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4L4 20"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+  <symbol id="i-fp" viewBox="0 0 24 24"><path d="M5 12a7 7 0 0114 0v3M8 12a4 4 0 018 0v4M12 12v6M3 15v-3a9 9 0 0118 0v2"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="12" r="3.5"/><path d="M11.5 12H21M18 12v3M21 12v2"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M3 12l18-9-6 18-3-7z"/></symbol>
+</svg>
 
-<nav>
-  <div class="wrap">
-    <a class="brand" href="#top">Minahil</a>
-    <a class="btn small" href="BOOKING_LINK">Book a free audit</a>
-  </div>
-</nav>
+<nav><div class="wrap">
+  <a class="brand" href="#top">Minahil</a>
+  <a class="btn small" href="https://calendar.zoho.com/zc/view/slot-booking/0801123cc6545af042968de38fd23e690000e2314b24de3550551eb978e1a3383891e3e31a5c95c0e766a3c6f9dbc9350e1e11e7417702f9401297231694ff03" target="_blank" rel="noopener">Claim a spot</a>
+</div></nav>
 
 <main id="top">
 
 <section class="dark hero">
+  <div class="deco l" aria-hidden="true"><svg><use href="#i-fp"/></svg></div><div class="deco r" aria-hidden="true"><svg><use href="#i-search"/></svg></div>
   <div class="wrap">
-    <span class="tag">Only 2 audit spots left before 26 Dec</span>
-    <h1>Your ads aren't broken. One stage is. Let's find the culprit.</h1>
-    <p class="sub">I'm your angle detective for D2C wellness and e-commerce brands. Send me your numbers and I'll hand you a written audit that shows exactly where sales are slipping out the back door. Free, obviously.</p>
-    <a class="btn" href="BOOKING_LINK">Book your free Ad Audit &rarr;</a>
+    <div>
+      <span class="tag">Classified: only 2 audit files open before 26 Dec</span>
+      <h1>Somebody's stealing your sales. Want me to find out who?</h1>
+      <p class="sub">Pouring more budget into a leaking ad only makes it leak faster. Hand me your numbers and I'll name the stage where sales slip out. In 3 working days: a written audit, a Loom walkthrough and one fix to test. Free, and yours to keep.</p>
+      <div class="cta">
+        <a class="btn" href="https://calendar.zoho.com/zc/view/slot-booking/0801123cc6545af042968de38fd23e690000e2314b24de3550551eb978e1a3383891e3e31a5c95c0e766a3c6f9dbc9350e1e11e7417702f9401297231694ff03" target="_blank" rel="noopener">Open my case file <span>&rarr;</span></a>
+        <span class="hand">your fix lands in 3 days</span>
+      </div>
+    </div>
+    <div class="art">
+      <div class="blob"><img src="photo.png" alt="Minahil" onerror="this.remove()"></div>
+      <span class="chip c1"><svg class="i"><use href="#i-search"/></svg>angle detective</span>
+      <span class="chip c2">case #001: your ads</span>
+    </div>
   </div>
 </section>
 
+<div class="ticker" aria-hidden="true"><div>Hook rate &bull; Hold rate &bull; Link CTR &bull; Conversion &bull; Find the leak &bull; Fix that stage first &bull; Hook rate &bull; Hold rate &bull; Link CTR &bull; Conversion &bull; Find the leak &bull; Fix that stage first &bull; Hook rate &bull; Hold rate &bull; Link CTR &bull; Conversion &bull; Find the leak &bull; Fix that stage first &bull; Hook rate &bull; Hold rate &bull; Link CTR &bull; Conversion &bull; Find the leak &bull; Fix that stage first &bull; </div></div>
+
 <section>
+  <div class="deco l" aria-hidden="true"><svg><use href="#i-key"/></svg></div><div class="deco r" aria-hidden="true"><svg><use href="#i-lock"/></svg></div>
   <div class="wrap">
-    <h2>The investigation: 4 stages, 1 culprit</h2>
-    <ol class="ladder">
-      <li><div class="bar"><b>Hook</b><span>Did they stop scrolling?</span></div></li>
-      <li><div class="bar"><b>Body</b><span>Did they stick around?</span></div></li>
-      <li class="leak"><div class="bar"><b>Click</b><span>Did they tap?</span></div></li>
-      <li><div class="bar"><b>Conversion</b><span>Did they buy?</span></div></li>
-    </ol>
-    <p class="after">I find the first stage that is underperforming and fix that one first. Everything after it is noise.</p>
+    <h2 class="reveal">The suspects: 4 stages, 1 culprit</h2>
+    <p class="lede reveal">You're paying for the clicks. The sales never show up. Somewhere between the scroll and the checkout, something slips out. I question four stages, in order, and stop at the first one that can't explain itself.</p>
+    <div class="stairs">
+      <div class="stair reveal"><span class="sus">Suspect 01</span><svg class="i"><use href="#i-bolt"/></svg><h3>Hook</h3><p>Did they stop scrolling?</p></div>
+      <div class="stair reveal"><span class="sus">Suspect 02</span><svg class="i"><use href="#i-eye"/></svg><h3>Body</h3><p>Did they stick around?</p></div>
+      <div class="stair leak reveal"><span class="sus">Suspect 03</span><svg class="i"><use href="#i-tap"/></svg><h3>Click</h3><p>Did they tap?</p><span class="hand">caught red-handed (example)</span></div>
+      <div class="stair reveal"><span class="sus">Suspect 04</span><svg class="i"><use href="#i-bag"/></svg><h3>Conversion</h3><p>Did they buy?</p></div>
+    </div>
+    <p class="after reveal">The first stage that fails the interrogation is your culprit. Everything after it is noise until it's fixed.</p>
   </div>
 </section>
 
 <section class="dark">
+  <div class="deco l" aria-hidden="true"><svg><use href="#i-eye"/></svg></div><div class="deco r" aria-hidden="true"><svg><use href="#i-fp"/></svg></div>
   <div class="wrap">
-    <h2>How to get your audit (easy, promise)</h2>
-    <ol class="steps">
-      <li>Book a quick 15-minute intro call. No pitch deck, no pressure.</li>
-      <li>Send me view access to your ad account, or a 30-day export (CTR, conversion rate, CPA, ROAS, frequency).</li>
-      <li>I send back a written audit plus a Loom walkthrough within 3 working days, with your first fix to test.</li>
-    </ol>
-    <a class="btn" href="BOOKING_LINK">Book your free Ad Audit &rarr;</a>
+    <h2 class="reveal">Case notes</h2>
+    <p class="lede reveal">What the numbers usually give away.</p>
+    <div class="notes hand">
+      <div class="note reveal">Hook rate under 25%? Nobody's stopping. Fix the first 3 seconds before anything else.</div>
+      <div class="note reveal">Good hook, bad hold? The ad promises something it doesn't deliver. Tighten it.</div>
+      <div class="note reveal">Lots of clicks, no sales? Probably not the ad. Go look at the page it lands on.</div>
+    </div>
+    <p class="tail hand reveal">Your audit does this, but for your ads.</p>
   </div>
 </section>
 
 <section>
+  <div class="deco l" aria-hidden="true"><svg><use href="#i-search"/></svg></div><div class="deco r" aria-hidden="true"><svg><use href="#i-file"/></svg></div>
   <div class="wrap">
-    <h2>Who's holding the magnifying glass</h2>
-    <div class="about">
-      <img class="me" src="photo.png" alt="Minahil" width="120" height="120" onerror="this.remove()">
-      <p>I'm Minahil, a creative strategist for D2C wellness and e-commerce brands. I've managed Meta ad accounts across different industries at The Digital Crew, and I read your numbers before I write a single ad. Zero guessing, zero vibes-only strategy.</p>
+    <h2 class="reveal">How the case gets opened</h2>
+    <p class="lede reveal">Three steps. Two minutes of your time.</p>
+    <div class="steps">
+      <div class="step reveal"><span class="n">1</span><svg class="i"><use href="#i-cal"/></svg><p>Book a quick 15-minute intro call. No pitch deck, no pressure.</p></div>
+      <div class="step reveal"><span class="n">2</span><svg class="i"><use href="#i-file"/></svg><p>Send me view access to your ad account, or a 30-day export (CTR, conversion rate, CPA, ROAS, frequency).</p></div>
+      <div class="step reveal"><span class="n">3</span><svg class="i"><use href="#i-send"/></svg><p>I send back a written audit plus a Loom walkthrough within 3 working days, with your first fix to test.</p></div>
+    </div>
+    <a class="btn" href="https://calendar.zoho.com/zc/view/slot-booking/0801123cc6545af042968de38fd23e690000e2314b24de3550551eb978e1a3383891e3e31a5c95c0e766a3c6f9dbc9350e1e11e7417702f9401297231694ff03" target="_blank" rel="noopener">Book my 15-minute intro <span>&rarr;</span></a>
+  </div>
+</section>
+
+<section class="neonbg">
+  <div class="deco l" aria-hidden="true"><svg><use href="#i-fp"/></svg></div><div class="deco r" aria-hidden="true"><svg><use href="#i-tap"/></svg></div>
+  <div class="wrap about">
+    <div class="reveal">
+      <h2>Hi, I'm Minahil.</h2>
+      <span class="hand">(yes, the detective)</span>
+    </div>
+    <div class="reveal">
+      <p>I help DTC brands work out why their ads stopped working, and what to test next.</p>
+      <p>Fair warning: I'm early in my freelance era, which means I'm not juggling 30 clients. Your audit gets all of my attention.</p>
+      <p>Every audit ends the same way: the stage, the number, why it's happening, and one test to run. If I can't back it with a number, it doesn't go in.</p>
     </div>
   </div>
 </section>
 
 <section class="dark">
+  <div class="deco l" aria-hidden="true"><svg><use href="#i-lock"/></svg></div><div class="deco r" aria-hidden="true"><svg><use href="#i-key"/></svg></div>
   <div class="wrap">
-    <details>
-      <summary>Is it actually free?</summary>
-      <p>Yes. The audit is yours to keep. No catch, no surprise invoice.</p>
-    </details>
-    <details>
-      <summary>Do I have to hand over ad account access?</summary>
-      <p>Nope. A 30-day export works too.</p>
-    </details>
-    <details>
-      <summary>What happens after?</summary>
-      <p>You get your findings and a first fix to test. Want help building it? I'll send a simple proposal. If not, we're still friends.</p>
-    </details>
-
-    <div class="final">
-      <h2>Still here? Perfect. Let's find your leak.</h2>
-      <a class="btn" href="BOOKING_LINK">Book your free Ad Audit &rarr;</a>
+    <div class="faq reveal">
+      <details>
+        <summary>Is it actually free?</summary>
+        <p>Yes. The audit is yours to keep. No catch, no surprise invoice.</p>
+      </details>
+      <details>
+        <summary>Do I have to hand over ad account access?</summary>
+        <p>Nope. A 30-day export works too.</p>
+      </details>
+      <details>
+        <summary>What happens after?</summary>
+        <p>You get your findings and a first fix to test. Want help building it? I'll send a simple proposal. If not, we're still friends.</p>
+      </details>
     </div>
-
-    <footer>&copy; 2026 Minahil &middot; minahil@minahilsaleem.studio</footer>
+    <div class="final reveal">
+      <h2>Still here? Good. Two files left before 26 Dec.</h2>
+      <a class="btn" href="https://calendar.zoho.com/zc/view/slot-booking/0801123cc6545af042968de38fd23e690000e2314b24de3550551eb978e1a3383891e3e31a5c95c0e766a3c6f9dbc9350e1e11e7417702f9401297231694ff03" target="_blank" rel="noopener">Claim 1 of 2 spots <span>&rarr;</span></a>
+    </div>
+    <footer>
+      <div class="social">
+        <a href="https://www.linkedin.com/in/minahil-saleem-bb00273aa/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="i"><use href="#i-in"/></svg></a>
+        <a href="https://www.instagram.com/the.brief_2.o/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="i"><use href="#i-ig"/></svg></a>
+        <a href="https://x.com/MinahilMaj38972" target="_blank" rel="noopener" aria-label="X"><svg class="i"><use href="#i-x"/></svg></a>
+      </div>
+      <a class="mail" href="mailto:minahil@minahilsaleem.studio"><svg class="i"><use href="#i-mail"/></svg>minahil@minahilsaleem.studio</a>
+      <span>&copy; 2026 Minahil</span>
+    </footer>
   </div>
 </section>
 
 </main>
+<script>
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+  els.forEach(function(e,i){e.style.transitionDelay=(i%4)*70+'ms';io.observe(e)});
+})();
+</script>
 </body>
 </html>
